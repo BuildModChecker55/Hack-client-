@@ -1,0 +1,12 @@
+BUILD (Windows, butuh internet)
+1. Ekstrak zip dulu.
+2. Klik dua kali BUILD.bat. Java 21 dan Gradle dicari, kalau tidak ada diunduh ke folder .tools.
+3. Jar jadi di folder HASIL.
+Kalau gagal, kirim isi build-log.txt.
+
+PASANG: Minecraft 1.21.11 + Fabric Loader + Fabric API. Jar dari HASIL ke folder mods kamu.
+
+PAKAI: Shift kanan = menu, J = ESP nyala/mati.
+Tes anti cheat di mode survival. FLY butuh allow-flight nyala di server.
+
+BOT BASE: creative, berdiri di tanah datar, tekan K. Slot hotbar 9 akan ditimpa.
